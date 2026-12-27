@@ -1,36 +1,28 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SWT Driver • Цена километра</title>
-<style>body{background:#0a1019;color:#eef3fa;font:17px/1.5 system-ui;max-width:740px;margin:auto;padding:22px}a,b,h2,output{color:#ffc44a}h1{line-height:1.1;font-size:clamp(32px,6vw,48px)}section{background:#172231;padding:18px;border-radius:16px;margin:20px 0}label{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:9px 0;font-size:15px}input,button{background:#0a1019;color:white;font:inherit;width:85px;border:1px solid #53677d;padding:7px;border-radius:7px}button{width:auto;color:#ffc44a}table{width:100%;text-align:right;font-size:15px;border-collapse:collapse}td,th{border-bottom:1px solid #445062;padding:9px 2px}td:first-child,th:first-child{text-align:left}output{font-size:20px;font-weight:bold}small{color:#b5c5d5}</style>
-<nav aria-label="Навигация" style="display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between"><a style="padding:10px 0" href="../">← На главную SWT Driver</a><a style="padding:10px 0" href="https://t.me/SWTDriver">Telegram</a></nav><small>27.12.2026</small>
-<h1>Сколько стоит километр на межгороде?</h1>
-<p>За 300 км пассажир платит 9 000 ₽. На бензин туда и обратно уйдёт 4 080 ₽. У водителя остаётся 4 920 ₽. Можно ли считать их заработком?</p>
-<p>Посмотрим, что происходит с этими деньгами за 600 км, если обратного заказа нет. Возьмём свой седан без кредита и 100 000 км общего пробега в год.</p>
-<section><b>Куда уходят 4 920 ₽</b>
-<table><tr><th>Статья</th><th>На 1 км</th><th>За рейс</th></tr>
-<tr><td>ТО и ремонт</td><td>2,50 ₽</td><td>1 500 ₽</td></tr>
-<tr><td>Шины</td><td>0,70 ₽</td><td>420 ₽</td></tr>
-<tr><td>Потеря стоимости</td><td>4,00 ₽</td><td>2 400 ₽</td></tr>
-<tr><td>Постоянные расходы</td><td>1,00 ₽</td><td>600 ₽</td></tr></table>
-<p>Итого ещё <b>4 920 ₽</b>. На оплату работы водителя осталось 0 ₽.</p></section>
-<p>Это условный бюджет для планирования на 2027 год. Бензин округлили до 85 ₽/л по <a href="https://card-oil.ru/benzin/rostov-na-donu/">цене АИ-95 в Ростове-на-Дону</a> на 25 декабря 2026 года (85,15 ₽/л). Остальные значения заданы для примера. Замените их своими.</p>
-<h2>Посчитайте свой рейс</h2>
-<p>Укажите оплаченные километры в обе стороны. В пустой пробег включите подачу и возвращение без пассажира. Если тарифы разные, разделите суммарную выручку на оплаченные километры.</p>
-<form id="calc"><section id="fields"></section><button type="reset">Вернуть пример</button></form>
-<section id="result"></section>
-<h2>Как проверить расходы</h2>
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Калькулятор себестоимости километра • SWT Driver</title>
+<link rel="stylesheet" href="../swt42/site.css"><link rel="icon" href="../swt-driver-logo.png">
+<header><nav><a href="../"><img src="../swt42/logo.png" alt="SWT Driver"></a><div class="links"><a href="../#products">Инструменты</a><a class="active" href="./">Калькулятор</a><a href="../#how">Как начать</a><a href="../#guide">Полезное</a><a href="../#faq">Вопросы</a></div><a class="tg" href="https://t.me/SWTDriver">Telegram ↗</a></nav></header>
+<section id="tool"><a class="back" href="../">← На главную SWT Driver</a><h1>Себестоимость <em>километра</em></h1><p style="margin-top:12px">Замените цифры из примера своими. Итог пересчитывается сразу.</p><div class="layout"><form id="calc"><div id="fields" style="display:contents"></div><button type="reset">Вернуть пример</button> <a style="color:var(--g);display:inline-block;margin:15px 0" href="#result">К результату ↑</a></form><aside><div id="result" aria-live="polite" class="panel"></div><a class="back" style="margin:18px 0" href="#calc">Изменить параметры ↓</a></aside></div><details id="help"><summary>Как проверить расходы</summary><h2>Как проверить расходы</h2>
 <p><b>Топливо.</b> Умножьте расход на цену единицы и разделите на 100. Для газа учтите бензин на запуск. Для электромобиля используйте оплаченные кВт·ч с учётом потерь.</p>
 <p><b>ТО, ремонт и шины.</b> Разделите расходы на пройденные километры. Например, комплект за 35 000 ₽ с ресурсом 50 000 км стоит 0,70 ₽/км. Для двух сезонов возьмите среднее по долям пробега. Включите шиномонтаж.</p>
 <p><b>Потеря стоимости.</b> Если за 200 000 км машина подешевеет на 800 000 ₽, каждый километр обойдётся в 4 ₽. Для кредитной машины отдельно учтите проценты. Погашение основного долга вместе с амортизацией даст двойной счёт.</p>
 <p><b>Постоянные расходы.</b> Сложите страховку, транспортный налог, техосмотр и другие годовые расходы. Для аренды добавьте годовую аренду, обнулите потерю стоимости и исключите статьи, которые уже оплачивает арендодатель.</p>
 <p><b>Порог тарифа.</b> Сложите расходы на весь пробег и доплаты за рейс. Разделите на оплаченные километры и на долю выручки после удержаний. Для целевого тарифа сначала добавьте оплату своего времени, включая ожидание. Удержания здесь задаются общей долей от полной выручки.</p>
 <small>Расчёты выполняются на устройстве. После закрытия страницы введённые данные не сохраняются.</small>
-<footer style="margin-top:24px"><a href="../" style="display:inline-block;padding:12px 0">← На главную SWT Driver</a></footer><script>
+</details></section>
+<footer><a href="../">← На главную SWT Driver</a><a href="https://t.me/SWTDriver">Telegram ↗</a></footer>
+<script>
+
 const names=['Пробег за год, км','Расход на 100 км, л','Цена топлива, ₽/л','ТО и ремонт, ₽/км','Шины, ₽/км','Потеря стоимости, ₽/км','Постоянные расходы, ₽/год','Оплачено, км','Пустой пробег, км','Тариф, ₽/км','Платные дороги и прочее за свой счёт, ₽','Комиссии и налоги, % выручки','Время рейса, ч','Желаемая оплата, ₽/ч'];
 fields.innerHTML=names.map((n,i)=>'<label>'+n+'<input type="number" step="any" min="0" required value="'+[100000,8,85,2.5,.7,4,100000,300,300,30,0,0,10,600][i]+'"></label>').join('');
 const fmt=x=>x.toLocaleString('ru-RU',{maximumFractionDigits:2});
 function run(){
-let [y,l,p,m,t,d,f,k,e,r,a,u,h,w]=Array.from(document.querySelectorAll('input'),i=>i.valueAsNumber);
+let [y,l,p,m,t,d,f,k,e,r,a,u,h,w]=Array.from(document.querySelectorAll('input'),i=>i).sort((a,b)=>(a.dataset.i||0)-(b.dataset.i||0)).map(i=>i.valueAsNumber);
 if(!calc.checkValidity()||!y||!k||!h||u>=100){result.textContent='Проверьте поля. Пробег за год, оплаченный путь и время должны быть больше нуля. Удержания меньше 100%.';return}
 let c=l*p/100+m+t+d+f/y,b=c*(k+e)+a,z=k*(1-u/100),net=x=>z*x-b;
-result.innerHTML='<output>'+fmt(c)+' ₽/км · '+fmt(b)+' ₽ за рейс</output><p>После расходов и удержаний <b>'+fmt(net(r))+' ₽</b> за рейс, или '+fmt(net(r)/h)+' ₽/ч.</p>Порог без оплаты труда — '+fmt(Math.ceil(b/z*100-1e-8)/100)+' ₽/км.<br>Для оплаты своего времени — <b>'+fmt(Math.ceil((b+h*w)/z*100-1e-8)/100)+' ₽/км.</b><table><tr><th>Тариф</th><th>Остаток</th><th>За час</th></tr>'+[27,30,35,45].map(x=>'<tr><td>'+x+' ₽/км</td><td>'+fmt(net(x))+' ₽</td><td>'+fmt(net(x)/h)+' ₽</td></tr>').join('')+'</table>'}
+result.innerHTML='<small>Остаток за рейс</small><output>'+fmt(net(r))+' ₽</output><p>'+fmt(net(r)/h)+' ₽/ч за '+fmt(h)+' ч работы</p>'+[['Себестоимость',c,' ₽/км'],['Расходы на рейс',b,' ₽'],['Тариф без оплаты труда',Math.ceil(b/z*100-1e-8)/100,' ₽/км'],['С оплатой времени',Math.ceil((b+h*w)/z*100-1e-8)/100,' ₽/км']].map(([n,x,u])=>'<div class="line">'+n+'<b>'+fmt(x)+u+'</b></div>').join('')+'<h3>Сравнение тарифов</h3><table><tr><th>Тариф</th><th>Остаток</th><th>За час</th></tr>'+[27,30,35,45].map(x=>'<tr class="'+(r===x?'highlight':'')+'"><td>'+x+' ₽/км</td><td class="'+(net(x)<0?'negative':net(x)>0?'positive':'')+'">'+fmt(net(x))+' ₽</td><td>'+fmt(net(x)/h)+' ₽</td></tr>').join('')+'</table>'}
 calc.oninput=run;calc.onreset=()=>setTimeout(run);run()
+
+const labels=[...fields.children];fields.replaceChildren();
+for(const [title,ids] of [['Маршрут и выручка',[7,8,9,10,11]],['Время водителя',[12,13]],['Расходы на автомобиль',[0,1,2,3,4,5,6]]]){
+let box=document.createElement('div');box.className='panel';box.innerHTML='<h3>'+title+'</h3>';for(let i of ids){labels[i].querySelector('input').dataset.i=i;box.append(labels[i])}fields.append(box)}
 </script></html>
