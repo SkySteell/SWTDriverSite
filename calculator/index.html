@@ -1,6 +1,6 @@
 <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SWT Driver • Цена километра</title>
 <style>body{background:#0a1019;color:#eef3fa;font:17px/1.5 system-ui;max-width:740px;margin:auto;padding:22px}a,b,h2,output{color:#ffc44a}h1{line-height:1.1;font-size:clamp(32px,6vw,48px)}section{background:#172231;padding:18px;border-radius:16px;margin:20px 0}label{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:9px 0;font-size:15px}input,button{background:#0a1019;color:white;font:inherit;width:85px;border:1px solid #53677d;padding:7px;border-radius:7px}button{width:auto;color:#ffc44a}table{width:100%;text-align:right;font-size:15px;border-collapse:collapse}td,th{border-bottom:1px solid #445062;padding:9px 2px}td:first-child,th:first-child{text-align:left}output{font-size:20px;font-weight:bold}small{color:#b5c5d5}</style>
-<a href="https://t.me/SWTDriver">SWT Driver</a>　<small>27.12.2026</small>
+<nav aria-label="Навигация" style="display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between"><a style="padding:10px 0" href="../">← На главную SWT Driver</a><a style="padding:10px 0" href="https://t.me/SWTDriver">Telegram</a></nav><small>27.12.2026</small>
 <h1>Сколько стоит километр на межгороде?</h1>
 <p>За 300 км пассажир платит 9 000 ₽. На бензин туда и обратно уйдёт 4 080 ₽. У водителя остаётся 4 920 ₽. Можно ли считать их заработком?</p>
 <p>Посмотрим, что происходит с этими деньгами за 600 км, если обратного заказа нет. Возьмём свой седан без кредита и 100 000 км общего пробега в год.</p>
@@ -23,7 +23,7 @@
 <p><b>Постоянные расходы.</b> Сложите страховку, транспортный налог, техосмотр и другие годовые расходы. Для аренды добавьте годовую аренду, обнулите потерю стоимости и исключите статьи, которые уже оплачивает арендодатель.</p>
 <p><b>Порог тарифа.</b> Сложите расходы на весь пробег и доплаты за рейс. Разделите на оплаченные километры и на долю выручки после удержаний. Для целевого тарифа сначала добавьте оплату своего времени, включая ожидание. Удержания здесь задаются общей долей от полной выручки.</p>
 <small>Расчёты выполняются на устройстве. После закрытия страницы введённые данные не сохраняются.</small>
-<script>
+<footer style="margin-top:24px"><a href="../" style="display:inline-block;padding:12px 0">← На главную SWT Driver</a></footer><script>
 const names=['Пробег за год, км','Расход на 100 км, л','Цена топлива, ₽/л','ТО и ремонт, ₽/км','Шины, ₽/км','Потеря стоимости, ₽/км','Постоянные расходы, ₽/год','Оплачено, км','Пустой пробег, км','Тариф, ₽/км','Платные дороги и прочее за свой счёт, ₽','Комиссии и налоги, % выручки','Время рейса, ч','Желаемая оплата, ₽/ч'];
 fields.innerHTML=names.map((n,i)=>'<label>'+n+'<input type="number" step="any" min="0" required value="'+[100000,8,85,2.5,.7,4,100000,300,300,30,0,0,10,600][i]+'"></label>').join('');
 const fmt=x=>x.toLocaleString('ru-RU',{maximumFractionDigits:2});
